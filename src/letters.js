@@ -90,4 +90,13 @@ export const LETTERS = {
     asImage: 'letters/11-13-2026.jpg',
     font: 'Georgia, serif',
   },
+  // Same look as 11-13-2026.letter. Run `npm run letter-image` after changing the text.
+  '11-21-2026': {
+    title: '11-21-2026.letter',
+    lines: [
+      "I wasn't expecting perfection from you, and admitting you were overwhelmed would have made me respect you more, not pity you. Things only ended because you chose defensiveness over honesty when all I wanted was a real partnership.",
+    ],
+    asImage: 'letters/11-21-2026.jpg',
+    font: 'Georgia, serif',
+  },
 };
