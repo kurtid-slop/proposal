@@ -1,8 +1,13 @@
 // Text for the site.
 
-// ✏️ PASSWORD for the skater-girl folder on the first screen
-export const FOLDER_PASSWORD = 'alix';
+// ✏️ PASSWORD for the skater-girl folder on the first screen.
+// Only its SHA-256 hash is stored, since the repo is public. To change it:
+//   printf %s 'new-password' | shasum -a 256   (lowercase; spaces at the ends are ignored)
+export const FOLDER_PASSWORD_SHA256 = 'dd388fe3b61c3b693b062c5a4461e14972d202c630eb582b8705eec50052f004';
 export const WRONG_PASSWORD = "This folder isn't for you";
+// the old password gets its own hint
+export const OLD_PASSWORD = 'alix';
+export const OLD_PASSWORD_MESSAGE = 'ask the admin for the updated password.';
 
 // ✏️ WRITE YOUR MESSAGE HERE
 // Each string is one line. They type out one after another.

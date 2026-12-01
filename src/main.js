@@ -2,10 +2,12 @@ import './style.css';
 import { diarySvg, folderSvg, heartSvg, presentSvg, questionSvg } from './pixels.js';
 import { setupPlayer } from './player.js';
 import {
-  FOLDER_PASSWORD,
+  FOLDER_PASSWORD_SHA256,
   MESSAGE,
   NO_LIMIT,
   NO_MESSAGE,
+  OLD_PASSWORD,
+  OLD_PASSWORD_MESSAGE,
   QUESTION,
   TYPING,
   WRONG_PASSWORD,
@@ -63,10 +65,27 @@ $('folder').addEventListener('click', () => {
   $('lock-input').focus();
 });
 
-$('lock-form').addEventListener('submit', (e) => {
+// The password is checked against its SHA-256 hash. Hashing is async, so it's
+// done while she types: the submit can then unlock straight away, still inside
+// the tap, which iPhones need for Surf to start playing.
+const passwordText = () => $('lock-input').value.trim().toLowerCase();
+async function sha256(text) {
+  const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(bytes)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+let typedHash = { text: null, hash: null };
+$('lock-input').addEventListener('input', async () => {
+  const text = passwordText();
+  const hash = await sha256(text);
+  if (text === passwordText()) typedHash = { text, hash };
+});
+
+$('lock-form').addEventListener('submit', async (e) => {
   e.preventDefault();
   const input = $('lock-input');
-  if (input.value.trim().toLowerCase() === FOLDER_PASSWORD.toLowerCase()) {
+  const text = passwordText();
+  const hash = typedHash.text === text ? typedHash.hash : await sha256(text);
+  if (hash === FOLDER_PASSWORD_SHA256) {
     unlocked = true;
     closeLock();
     openDesktopFolder();
@@ -77,7 +96,7 @@ $('lock-form').addEventListener('submit', (e) => {
   win.classList.remove('is-shaking');
   void win.offsetWidth; // restart the animation if it's already run
   win.classList.add('is-shaking');
-  $('lock-error').textContent = WRONG_PASSWORD;
+  $('lock-error').textContent = text === OLD_PASSWORD ? OLD_PASSWORD_MESSAGE : WRONG_PASSWORD;
   $('lock-error').hidden = false;
   input.value = '';
   input.focus();
