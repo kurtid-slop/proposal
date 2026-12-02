@@ -55,7 +55,21 @@ input {
 .desktop {
   min-height: 100%;
   display: grid;
-  place-items: center;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+}
+
+.desktop__notice {
+  margin: 0;
+  padding: 0 16px;
+  font-size: 24px;
+  text-align: center;
+  color: var(--ink);
+}
+
+.icon:disabled {
+  cursor: default;
 }
 
 .icon {
@@ -79,7 +93,7 @@ input {
   transition: transform 120ms steps(3);
 }
 
-.icon:hover .icon__art svg {
+.icon:not(:disabled):hover .icon__art svg {
   transform: translateY(-4px);
 }
 
