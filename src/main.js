@@ -6,8 +6,6 @@ import {
   MESSAGE,
   NO_LIMIT,
   NO_MESSAGE,
-  OLD_PASSWORD,
-  OLD_PASSWORD_MESSAGE,
   QUESTION,
   TYPING,
   WRONG_PASSWORD,
@@ -96,7 +94,7 @@ $('lock-form').addEventListener('submit', async (e) => {
   win.classList.remove('is-shaking');
   void win.offsetWidth; // restart the animation if it's already run
   win.classList.add('is-shaking');
-  $('lock-error').textContent = text === OLD_PASSWORD ? OLD_PASSWORD_MESSAGE : WRONG_PASSWORD;
+  $('lock-error').textContent = WRONG_PASSWORD;
   $('lock-error').hidden = false;
   input.value = '';
   input.focus();
