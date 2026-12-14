@@ -26,12 +26,21 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: skater-girl/package-lock.json
       - run: npm ci
+        working-directory: skater-girl
       - run: npm run build
+        working-directory: skater-girl
+      # root shows the GitHub-style "no site here" page; the real site lives under /skater-girl/
+      - run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp index.html _site/404.html
+          cp -R skater-girl/dist _site/skater-girl
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site
 
   deploy:
     needs: build

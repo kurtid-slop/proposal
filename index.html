@@ -1,251 +1,82 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#c7c7c7" />
-    <!-- fonts used by the ported scrapbook diary page -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" />
-    <title>alix</title>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <!-- GitHub's policy, widened only so the GoatCounter script can load and report -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data: https://kurtidslop.goatcounter.com; script-src https://gc.zgo.at; connect-src 'self' https://kurtidslop.goatcounter.com">
+    <title>Site not found &middot; GitHub Pages</title>
+    <style type="text/css" media="screen">
+      body {
+        background-color: #f1f1f1;
+        margin: 0;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      .container { margin: 50px auto 40px auto; width: 600px; text-align: center; }
+
+      a { color: #4183c4; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+
+      h1 { width: 800px; position:relative; left: -100px; letter-spacing: -1px; line-height: 60px; font-size: 60px; font-weight: 100; margin: 0px 0 50px 0; text-shadow: 0 1px 0 #fff; }
+      p { color: rgba(0, 0, 0, 0.5); margin: 20px 0; line-height: 1.6; }
+
+      ul { list-style: none; margin: 25px 0; padding: 0; }
+      li { display: table-cell; font-weight: bold; width: 1%; }
+
+      .logo { display: inline-block; margin-top: 35px; }
+      .logo-img-2x { display: none; }
+      @media
+      only screen and (-webkit-min-device-pixel-ratio: 2),
+      only screen and (   min--moz-device-pixel-ratio: 2),
+      only screen and (     -o-min-device-pixel-ratio: 2/1),
+      only screen and (        min-device-pixel-ratio: 2),
+      only screen and (                min-resolution: 192dpi),
+      only screen and (                min-resolution: 2dppx) {
+        .logo-img-1x { display: none; }
+        .logo-img-2x { display: inline-block; }
+      }
+
+      #suggestions {
+        margin-top: 35px;
+        color: #ccc;
+      }
+      #suggestions a {
+        color: #666666;
+        font-weight: 200;
+        font-size: 14px;
+        margin: 0 10px;
+      }
+
+    </style>
+    <script data-goatcounter="https://kurtidslop.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
   </head>
   <body>
-    <!-- Opening page: the folder -->
-    <main class="screen desktop" id="desktop">
-      <p class="desktop__notice">this site will be archived soon.</p>
-      <button class="icon" id="folder" type="button" aria-label="Open folder skater-girl">
-        <span class="icon__art" id="folder-art"></span>
-        <span class="icon__label">skater-girl</span>
-      </button>
-    </main>
 
-    <!-- Password prompt for the skater-girl folder -->
-    <div class="lock" id="lock" hidden>
-      <form class="window lock__window" id="lock-form" role="dialog" aria-label="Password required" novalidate>
-        <header class="window__bar">
-          <span class="window__title">skater-girl</span>
-          <button class="window__close" id="lock-close" type="button" aria-label="Cancel">x</button>
-        </header>
-        <div class="lock__body">
-          <label class="lock__label" for="lock-input">enter password</label>
-          <input class="lock__input" id="lock-input" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" />
-          <p class="lock__error" id="lock-error" role="alert" hidden></p>
-          <button class="btn btn--primary lock__submit" type="submit">open</button>
-        </div>
-      </form>
+    <div class="container">
+
+      <h1>404</h1>
+      <p><strong>There isn't a GitHub Pages site here.</strong></p>
+
+      <p>
+        If you're trying to publish one,
+        <a href="https://help.github.com/pages/">read the full documentation</a>
+        to learn how to set up <strong>GitHub Pages</strong>
+        for your repository, organization, or user account.
+      </p>
+
+      <div id="suggestions">
+        <a href="https://githubstatus.com">GitHub Status</a> &mdash;
+        <a href="https://twitter.com/githubstatus">@githubstatus</a>
+      </div>
+
+      <a href="/" class="logo logo-img-1x">
+        <img width="32" height="32" title="" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpFMTZCRDY3REIzRjAxMUUyQUQzREIxQzRENUFFNUM5NiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpFMTZCRDY3RUIzRjAxMUUyQUQzREIxQzRENUFFNUM5NiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkUxNkJENjdCQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2IiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkUxNkJENjdDQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+SM9MCAAAA+5JREFUeNrEV11Ik1EY3s4+ddOp29Q5b0opCgKFsoKoi5Kg6CIhuwi6zLJLoYLopq4qsKKgi4i6CYIoU/q5iDAKs6syoS76IRWtyJ+p7cdt7sf1PGOD+e0c3dygAx/67ZzzPM95/877GYdHRg3ZjMXFxepQKNS6sLCwJxqNNuFpiMfjVs4ZjUa/pmmjeD6VlJS8NpvNT4QQ7mxwjSsJiEQim/1+/9lgMHgIr5ohuxG1WCw9Vqv1clFR0dCqBODElV6v90ogEDjGdYbVjXhpaendioqK07CIR7ZAqE49PT09BPL2PMgTByQGsYiZlQD4uMXtdr+JxWINhgINYhGT2MsKgMrm2dnZXgRXhaHAg5jEJodUAHxux4LudHJE9RdEdA+i3Juz7bGHe4mhE9FNrgwBCLirMFV9Okh5eflFh8PR5nK5nDabrR2BNJlKO0T35+Li4n4+/J+/JQCxhmu5h3uJoXNHPbmWZAHMshWB8l5/ipqammaAf0zPDDx1ONV3vurdidqwAQL+pEc8sLcAe1CCvQ3YHxIW8Pl85xSWNC1hADDIv0rIE/o4J0k3kww4xSlwIhcq3EFFOm7KN/hUGOQkt0CFa5WpNJlMvxBEz/IVQAxg/ZRZl9wiHA63yDYieM7DnLP5CiAGsC7I5sgtYKJGWe2A8seFqgFJrJjEPY1Cn3pJ8/9W1e5VWsFDTEmFrBcoDhZJEQkXuhICMyKpjhahqN21hRYATKfUOlDmkygrR4o4C0VOLGJKrOITKB4jijzdXygBKixyC5TDQdnk/Pz8qRw6oOWGlsTKGOQW6OH6FBWsyePxdOXLTgxiyebILZCjz+GLgMIKnXNzc49YMlcRdHXcSwxFVgTInQhC9G33UhNoJLuqq6t345p9y3eUy8OTk5PjAHuI9uo4b07FBaOhsu0A4Unc+T1TU1Nj3KsSSE5yJ65jqF2DDd8QqWYmAZrIM2VlZTdnZmb6AbpdV9V6ec9znf5Q7HjYumdRE0JOp3MjitO4SFa+cZz8Umqe3TCbSLvdfkR/kWDdNQl5InuTcysOcpFT35ZrbBxx4p3JAHlZVVW1D/634VRt+FvLBgK/v5LV9WS+10xMTEwtRw7XvqOL+e2Q8V3AYIOIAXQ26/heWVnZCVfcyKHg2CBgTpmPmjYM8l24GyaUHyaIh7XwfR9ErE8qHoDfn2LTNAVC0HX6MFcBIP8Bi+6F6cdW/DICkANRfx99fEYFQ7Nph5i/uQiA214gno7K+guhaiKg9gC62+M8eR7XsBsYJ4ilam60Fb7r7uAj8wFyuwM1oIOWgfmDy6RXEEQzJMPe23DXrVS7rtyD3Df8z/FPgAEAzWU5Ku59ZAUAAAAASUVORK5CYII=">
+      </a>
+
+      <a href="/" class="logo logo-img-2x">
+        <img width="32" height="32" title="" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpEQUM1QkUxRUI0MUMxMUUyQUQzREIxQzRENUFFNUM5NiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpEQUM1QkUxRkI0MUMxMUUyQUQzREIxQzRENUFFNUM5NiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkUxNkJENjdGQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2IiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkUxNkJENjgwQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+hfPRaQAAB6lJREFUeNrsW2mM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">
+      </a>
     </div>
-
-    <!-- File explorer -->
-    <main class="screen explorer-screen" id="explorer-screen" hidden>
-      <section class="window explorer" aria-label="skater-girl folder">
-        <header class="window__bar">
-          <span class="window__title" id="explorer-title">skater-girl</span>
-          <button class="window__close" id="explorer-close" type="button" aria-label="Close">x</button>
-        </header>
-        <nav class="window__menu"><span>File</span><span>Edit</span><span>View</span><span>Help</span></nav>
-        <div class="window__toolbar">
-          <button class="nav-btn" id="explorer-back" type="button" aria-label="Back"><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z"/></svg></button>
-          <button class="nav-btn nav-btn--forward" id="explorer-forward" type="button" aria-label="Forward" disabled><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z"/></svg></button>
-          <div class="window__address" id="explorer-address">C:\Users\alix\skater-girl\</div>
-        </div>
-        <div class="window__body explorer__files" data-folder="root">
-          <button class="file file--new" type="button" data-letter="11-21-2026">
-            <span class="file__art"><img class="file__icon" src="icons/letter.png" alt="" /><span class="file__badge">new!</span></span>
-            <span class="file__label">11-21-2026.letter</span>
-          </button>
-          <button class="file" type="button" data-letter="11-13-2026">
-            <span class="file__art"><img class="file__icon" src="icons/letter.png" alt="" /></span>
-            <span class="file__label">11-13-2026.letter</span>
-          </button>
-          <button class="file" type="button" data-open-folder="birthday">
-            <span class="file__art"><span id="birthday-art"></span></span>
-            <span class="file__label">birthday</span>
-          </button>
-          <button class="file" type="button" data-open-folder="us-old">
-            <span class="file__art" id="us-old-art"></span>
-            <span class="file__label">us.old</span>
-          </button>
-        </div>
-        <!-- C:\Users\alix\skater-girl\us.old\ (everything from before) -->
-        <div class="window__body explorer__files" data-folder="us-old" hidden>
-          <button class="file" id="open-memories" type="button">
-            <span class="file__art"><img src="icons/reel.png" alt="" /></span>
-            <span class="file__label">memories.exe</span>
-          </button>
-          <button class="file" id="open-scrapbook" type="button">
-            <span class="file__art"><img src="icons/reel.png" alt="" /></span>
-            <span class="file__label">skater-girl.scrapbook</span>
-          </button>
-          <button class="file" id="open-question" type="button">
-            <span class="file__art" id="question-art"></span>
-            <span class="file__label">?.exe</span>
-          </button>
-          <button class="file" id="open-fan-edit" type="button" hidden>
-            <span class="file__art"><img class="file__icon" src="icons/fan-edit.png" alt="" /></span>
-            <span class="file__label">memories-fanedit.exe</span>
-          </button>
-          <button class="file" type="button" data-open-folder="letters">
-            <span class="file__art" id="letters-art"></span>
-            <span class="file__label">letters</span>
-          </button>
-        </div>
-        <!-- C:\Users\alix\skater-girl\us.old\letters\ -->
-        <div class="window__body explorer__files" data-folder="letters" hidden>
-          <button class="file" type="button" data-letter="september">
-            <span class="file__art"><img class="file__icon" src="icons/letter.png" alt="" /></span>
-            <span class="file__label">september.letter</span>
-          </button>
-          <button class="file" type="button" data-letter="09-27-2026">
-            <span class="file__art"><img class="file__icon" src="icons/letter.png" alt="" /></span>
-            <span class="file__label">09-27-2026.letter</span>
-          </button>
-        </div>
-        <!-- C:\Users\alix\skater-girl\birthday\ -->
-        <div class="window__body explorer__files" data-folder="birthday" hidden>
-          <button class="file" id="open-diary" type="button">
-            <span class="file__art" id="diary-art"></span>
-            <span class="file__label">skater-girl-2.diary</span>
-          </button>
-          <button class="file" type="button" data-letter="birthday">
-            <span class="file__art"><img class="file__icon" src="icons/letter.png" alt="" /></span>
-            <span class="file__label">birthday.letter</span>
-          </button>
-        </div>
-        <footer class="window__status" id="explorer-status">4 objects</footer>
-      </section>
-
-    </main>
-
-    <!-- memories.exe: film tapes -->
-    <main class="screen memories" id="memories-screen" hidden>
-      <button class="back" id="memories-close" type="button">&lt; back</button>
-      <p class="memories__hint">dev only: click a photo to crop it</p>
-      <div class="memories__tapes" id="tapes"></div>
-    </main>
-
-    <!-- ?.exe: the message and the question -->
-    <main class="screen proposal" id="proposal-screen" hidden>
-      <button class="back" id="proposal-close" type="button">&lt; back</button>
-      <div class="proposal__content">
-        <div class="proposal__message" id="proposal-message" aria-live="polite"></div>
-        <div class="proposal__question" id="proposal-question" aria-live="polite"></div>
-        <div class="proposal__answers" id="proposal-answers" hidden>
-          <button class="answer answer--yes" id="answer-yes" type="button">yes</button>
-          <button class="answer answer--no" id="answer-no" type="button">no</button>
-        </div>
-      </div>
-    </main>
-
-    <!-- after "yes": the gifs around the yes message -->
-    <main class="screen yay" id="yay-screen" hidden>
-      <div class="hearts" id="hearts" aria-hidden="true"></div>
-      <div class="yay__grid">
-        <img class="yay__gif yay__gif--a" data-src="yay/cat-dance.gif" alt="" width="104" height="112" />
-        <img class="yay__gif yay__gif--b" data-src="yay/cats-kiss.gif" alt="" width="140" height="115" />
-        <div class="yay__message" id="yay-message" aria-live="polite"></div>
-        <img class="yay__gif yay__gif--c" data-src="yay/cat-lick.gif" alt="" width="311" height="373" />
-        <button class="answer answer--yes yay__continue" id="yay-continue" type="button" hidden>continue &gt;</button>
-      </div>
-    </main>
-
-    <!-- shown after too many "no" clicks, then back to the folder -->
-    <main class="screen ok-screen" id="ok-screen" hidden>
-      <div class="ok-screen__text" id="ok-text" aria-live="polite"></div>
-    </main>
-
-    <!-- memories-fanedit.exe: swipe through the posts -->
-    <main class="screen fan-screen" id="fan-screen" hidden>
-      <section class="window fan" aria-label="memories-fanedit.exe">
-        <header class="window__bar">
-          <span class="window__title">memories-fanedit.exe</span>
-          <button class="window__close" id="fan-close" type="button" aria-label="Close">x</button>
-        </header>
-        <div class="fan__viewport" id="fan-viewport">
-          <div class="fan__track" id="fan-track"></div>
-          <p class="fan__empty" id="fan-empty" hidden>add photos to the fan-edit folder</p>
-          <button class="nav-btn fan__arrow fan__arrow--prev" id="fan-prev" type="button" aria-label="Previous post"><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z"/></svg></button>
-          <button class="nav-btn fan__arrow fan__arrow--next" id="fan-next" type="button" aria-label="Next post"><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z"/></svg></button>
-        </div>
-        <footer class="fan__footer">
-          <span class="fan__dots" id="fan-dots" aria-hidden="true"></span>
-          <span class="fan__count" id="fan-count"></span>
-          <button class="btn btn--primary fan__download" id="fan-download" type="button">download</button>
-        </footer>
-      </section>
-    </main>
-
-    <!-- letters: the chosen letter on lined paper -->
-    <main class="screen letter-screen" id="letter-screen" hidden>
-      <img class="letter__envelope" src="icons/letter.png" alt="" />
-      <section class="window letter" id="letter-window">
-        <header class="window__bar">
-          <span class="window__title" id="letter-title"></span>
-          <button class="window__close" id="letter-close" type="button" aria-label="Close">x</button>
-        </header>
-        <div class="window__body letter__paper" id="letter-paper"></div>
-      </section>
-    </main>
-
-    <!-- skater-girl-2.diary: a book ported from the Scrapbook Diary app -->
-    <main class="screen diary-screen" id="diary-screen" hidden>
-      <section class="window diary" id="diary-window">
-        <header class="window__bar">
-          <span class="window__title" id="diary-title"></span>
-          <button class="window__close" id="diary-close" type="button" aria-label="Close">x</button>
-        </header>
-        <div class="window__body diary__body" id="diary-body">
-          <form class="lock__body diary__gate" id="diary-gate" novalidate>
-            <label class="lock__label" for="diary-input">this diary is password protected</label>
-            <input class="lock__input" id="diary-input" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" />
-            <p class="lock__error" id="diary-error" role="alert" hidden></p>
-            <button class="btn btn--primary lock__submit" id="diary-unlock" type="submit">unlock</button>
-          </form>
-          <div class="diary-book" id="diary-book" hidden></div>
-          <button class="btn diary__edit-btn" id="diary-edit" type="button" hidden>edit (dev only)</button>
-        </div>
-        <footer class="window__status" id="diary-status"></footer>
-      </section>
-    </main>
-
-    <!-- skater-girl.scrapbook: scrollable scrapbook image -->
-    <main class="screen scrapbook-screen" id="scrapbook-screen" hidden>
-      <section class="window scrapbook" aria-label="skater-girl.scrapbook">
-        <header class="window__bar">
-          <span class="window__title">skater-girl.scrapbook</span>
-          <button class="window__close" id="scrapbook-close" type="button" aria-label="Close">x</button>
-        </header>
-        <div class="window__body scrapbook__scroll" id="scrapbook-scroll">
-          <img class="scrapbook__img" id="scrapbook-img" alt="Scrapbook of photos and notes" width="860" height="12506" />
-        </div>
-      </section>
-    </main>
-
-    <!-- Mini music player: stays on screen on every page once opened -->
-    <aside class="window player" id="player" aria-label="Music player" hidden>
-      <header class="window__bar">
-        <span class="window__title" id="player-bar-title">now playing</span>
-        <span class="player__buttons">
-          <button class="window__close" id="player-min" type="button" aria-label="Minimize player">_</button>
-          <button class="window__close" id="player-close" type="button" aria-label="Close player">x</button>
-        </span>
-      </header>
-      <div class="player__body">
-        <button class="nav-btn player__toggle" id="player-toggle" type="button" aria-label="Play"></button>
-        <div class="player__info">
-          <div class="player__row">
-            <span class="player__title" id="player-title"></span>
-            <span class="player__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          </div>
-          <input class="player__seek" id="player-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Seek" />
-          <span class="player__time" id="player-time">0:00 / 0:00</span>
-        </div>
-      </div>
-      <div class="player__volume">
-        <button class="player__mute" id="player-mute" type="button" aria-label="Mute"></button>
-        <input class="player__seek" id="player-volume" type="range" min="0" max="1" step="0.01" aria-label="Volume" />
-        <span class="player__time player__volume-value" id="player-volume-value"></span>
-      </div>
-    </aside>
-
-    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
