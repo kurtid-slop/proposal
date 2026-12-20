@@ -15,7 +15,7 @@
 
 cd "$(dirname "$0")/.." || exit 1
 NUMBER=$(git config notify.sms)
-SITE='https://kurtid-slop.github.io/proposal/skater-girl/'
+SITE='https://kurtid-slop.github.io/proposal/'
 MESSAGE="Albert added something new to the website: $SITE"
 NEXT=$(git config notify.next)
 [[ -n $NEXT ]] && MESSAGE=$NEXT

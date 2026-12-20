@@ -31,12 +31,14 @@ jobs:
         working-directory: skater-girl
       - run: npm run build
         working-directory: skater-girl
-      # root shows the GitHub-style "no site here" page; the real site lives under /skater-girl/
+      # root is the real site; the GitHub-style "no site here" page lives at /404/ and
+      # answers wrong addresses; /skater-girl/ redirects to root so old links still work
       - run: |
-          mkdir -p _site
-          cp index.html _site/index.html
+          mkdir -p _site/404 _site/skater-girl
+          cp -R skater-girl/dist/. _site/
+          cp index.html _site/404/index.html
           cp index.html _site/404.html
-          cp -R skater-girl/dist _site/skater-girl
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../"><link rel="canonical" href="../"><title>alix</title><a href="../">alix</a>\n' > _site/skater-girl/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
