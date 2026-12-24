@@ -38,6 +38,7 @@ jobs:
           cp -R skater-girl/dist/. _site/
           cp index.html _site/404/index.html
           cp index.html _site/404.html
+          cp -R _site/for-alix _site/claude-test  # test copy of the letter, so testing doesn't touch the real page's counts
           printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../"><link rel="canonical" href="../"><title>alix</title><a href="../">alix</a>\n' > _site/skater-girl/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

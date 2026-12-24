@@ -41,5 +41,23 @@
       <span>skater-girl</span>
     </a>
   </main>
+  <script>
+    // Tells GoatCounter each paragraph she reaches: it counts once the paragraph's middle is on screen
+    (() => {
+      const base = location.pathname.replace(/\/$/, '');
+      const ps = [...document.querySelectorAll('main p')];
+      const sent = new Set();
+      const send = (n, tries = 0) => window.goatcounter && goatcounter.count
+        ? goatcounter.count({ path: `${base}/p${n}`, title: `paragraph ${n} of ${ps.length}`, event: true })
+        : tries < 40 && setTimeout(() => send(n, tries + 1), 500); // count.js loads async; give up after 20 s (blocked)
+      const check = () => ps.forEach((p, i) => {
+        const r = p.getBoundingClientRect();
+        if (!sent.has(i) && r.top + r.height / 2 < innerHeight) { sent.add(i); send(i + 1); }
+      });
+      addEventListener('scroll', check, { passive: true });
+      addEventListener('resize', check);
+      check();
+    })();
+  </script>
 </body>
 </html>
