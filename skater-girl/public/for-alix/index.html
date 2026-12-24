@@ -42,20 +42,27 @@
     </a>
   </main>
   <script>
-    // Tells GoatCounter each paragraph she reaches: it counts once the paragraph's middle is on screen
+    // Tells GoatCounter when each paragraph comes on screen ("on": its middle is visible)
+    // and when it leaves ("off": fully scrolled away, or the tab/app is hidden)
     (() => {
       const base = location.pathname.replace(/\/$/, '');
       const ps = [...document.querySelectorAll('main p')];
-      const sent = new Set();
-      const send = (n, tries = 0) => window.goatcounter && goatcounter.count
-        ? goatcounter.count({ path: `${base}/p${n}`, title: `paragraph ${n} of ${ps.length}`, event: true })
-        : tries < 40 && setTimeout(() => send(n, tries + 1), 500); // count.js loads async; give up after 20 s (blocked)
-      const check = () => ps.forEach((p, i) => {
-        const r = p.getBoundingClientRect();
-        if (!sent.has(i) && r.top + r.height / 2 < innerHeight) { sent.add(i); send(i + 1); }
-      });
+      const on = new Set();
+      const send = (path, tries = 0) => window.goatcounter && goatcounter.count
+        ? goatcounter.count({ path, title: path.split('/').slice(-2).join(' '), event: true })
+        : tries < 40 && setTimeout(() => send(path, tries + 1), 500); // count.js loads async; give up after 20 s (blocked)
+      const mark = (i, state) => { state ? on.add(i) : on.delete(i); send(`${base}/p${i + 1}/${state ? 'on' : 'off'}`); };
+      const check = () => {
+        if (document.hidden) return;
+        ps.forEach((p, i) => {
+          const r = p.getBoundingClientRect(), mid = r.top + r.height / 2;
+          if (!on.has(i) && mid > 0 && mid < innerHeight) mark(i, true);
+          else if (on.has(i) && (r.bottom <= 0 || r.top >= innerHeight)) mark(i, false);
+        });
+      };
       addEventListener('scroll', check, { passive: true });
       addEventListener('resize', check);
+      document.addEventListener('visibilitychange', () => document.hidden ? [...on].forEach(i => mark(i, false)) : check());
       check();
     })();
   </script>
