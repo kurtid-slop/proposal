@@ -43,6 +43,8 @@ jobs:
           cp -R _site/for-alix-2 _site/claude-test-2
           sed -i 's#href="../for-alix-2/"#href="../claude-test-2/"#' _site/claude-test/index.html
           grep -q 'href="../claude-test-2/"' _site/claude-test/index.html
+          sed -i 's#href="../for-alix/"#href="../claude-test/"#' _site/claude-test-2/index.html
+          grep -q 'href="../claude-test/"' _site/claude-test-2/index.html
           printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../"><link rel="canonical" href="../"><title>alix</title><a href="../">alix</a>\n' > _site/skater-girl/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
